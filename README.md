@@ -5,18 +5,18 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/Toadoum">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=3A7BD5&center=true&vCenter=true&width=650&lines=If+your+language+isn't+in+the+dataset%2C+build+the+dataset.;Discourse+semantics+%C3%97+causal+reasoning+%C3%97+formal+methods;Voice+AI+for+African+languages%2C+in+production" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=3A7BD5&center=true&vCenter=true&width=680&lines=If+your+language+isn't+in+the+dataset%2C+build+the+dataset.;Discourse+semantics+%C3%97+causal+reasoning+%C3%97+formal+methods;Speech+and+multilingual+evaluation+for+African+languages;Open+to+research+internships+in+2027" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <!-- Social badges -->
-[![Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=uKClSfsAAAAJ&hl)
+[![Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=uKClSfsAAAAJ&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/toadoum)
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-FFD21E?style=for-the-badge)](https://huggingface.co/Toadoum)
 [![Website](https://img.shields.io/badge/Portfolio-1e4058?style=for-the-badge&logo=safari&logoColor=white)](https://toadoum.github.io)
 [![YouTube](https://img.shields.io/badge/Sakayo_Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@sakayotech)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ToadoumSari)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ToadoumSari)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-2617-081X)
 
 <img src="https://komarev.com/ghpvc/?username=Toadoum&style=flat-square&color=3a7bd5&label=Profile+views"/>
@@ -31,11 +31,12 @@
 class Sakayo:
     role        = "PhD Candidate in AI @ CRIL-CNRS (UMR 8188), Université d'Artois"
     thesis      = "Intertextuality & Causality: Towards a Semantic Analysis of Discourses"
-    also        = "Lead NLP @ PlotWeaver — voice AI for African languages (NVIDIA Inception)"
-    focus       = ["Discourse Semantics", "Causal Reasoning", "Formal Explainability (XAI)"]
-    languages   = {"native": ["Mbay", "French"], "fluent": "English",
-                   "shipped": ["Ngambay", "Hausa", "Yoruba", "Wolof", "..."]}
-    teaching    = "Algorithmics @ Université d'Artois · 80+ students trained across Chad & Cameroon"
+    focus       = ["Discourse Semantics", "Causal Reasoning", "Speech (ASR/TTS)",
+                   "Multilingual Evaluation", "Formal Explainability (XAI)"]
+    languages   = {"native": ["Ngambay", "French"], "professional": "English"}
+    worked_on   = ["Ngambay", "Hausa", "Yoruba", "Wolof", "Swahili", "..."]
+    teaching    = "Algorithmics @ Université d'Artois · 145+ students taught across Chad, Cameroon & France"
+    open_to     = "Research internships in 2027: speech, multilingual NLP, evaluation"
     mission     = "Building language tech for communities the industry forgot"
 ```
 
@@ -45,11 +46,12 @@ class Sakayo:
 
 | Project | What | Status |
 |:--------|:-----|:------:|
-| 🎓 **PhD Thesis** | Intertextuality & causal reasoning in discourse — bridging NLP with SAT/formal methods | ![](https://img.shields.io/badge/Year_2-in_progress-3a7bd5?style=flat-square) |
-| 📖 **IntertextMigra** | Detecting experiential intertextuality in migration narratives | ![](https://img.shields.io/badge/SIGDIAL_2026-accepted-2ea043?style=flat-square) |
-| 🇫🇷 **EvalLLM RAG** | Solo end-to-end French RAG pipeline (BM25 + dense + reranking) | ![](https://img.shields.io/badge/CORIA--TALN_2026-accepted-2ea043?style=flat-square) |
-| 🔍 **Discourse encoders, formal XAI & more** | Lightweight discourse-relation models, minimality-guaranteed probing, interpretable rule learning | ![](https://img.shields.io/badge/multiple_venues-under_review-d29922?style=flat-square) |
-| 🎙️ **PlotWeaver** | Production TTS/ASR for Hausa & Yoruba on AWS SageMaker | ![](https://img.shields.io/badge/live-production-2ea043?style=flat-square) |
+| 🎓 **PhD Thesis** | Intertextuality & causal reasoning in discourse, bridging NLP with formal methods; extending to speech | ![](https://img.shields.io/badge/Year_2-in_progress-3a7bd5?style=flat-square) |
+| 📖 **[IntertextMigra](https://github.com/Toadoum/IntertextMigra)** | Experiential intertextuality across migration routes: annotation-free task, 108 French narratives, 816 expert-scored pairs | ![](https://img.shields.io/badge/SIGDIAL_2026-published-2ea043?style=flat-square) |
+| 🧬 **Beyond Separability** | Contrastive coverage loss for LoRA: better representation geometry at unchanged accuracy, gains on African languages | ![](https://img.shields.io/badge/NAACL_2027-under_review-d29922?style=flat-square) |
+| 🧩 **FIRLAD** | Model-independent feature importance from Logical Analysis of Data (Minimal Support Sets) | ![](https://img.shields.io/badge/AAMAS_2027-under_review-d29922?style=flat-square) |
+| 🇫🇷 **EvalLLM RAG** | Solo end-to-end French RAG pipeline (BM25 + dense + reranking) with open-weight models | ![](https://img.shields.io/badge/CORIA--TALN-2026-2ea043?style=flat-square) |
+| 🔍 **Formal XAI & more** | Minimality-guaranteed probing, compact explanations for random forests, causal-reasoning probes for African languages | ![](https://img.shields.io/badge/in_revision-d29922?style=flat-square) |
 
 ---
 
@@ -58,23 +60,15 @@ class Sakayo:
 <table>
 <tr>
 <td width="30" align="center">🆕</td>
-<td><strong>IntertextMigra: Experiential Intertextuality in Migration Narratives</strong> — SIGDIAL 2026 <em>(accepted)</em></td>
+<td><strong>Detecting Experiential Intertextuality Across Migration Routes: Beyond Surface Similarity in French Narratives</strong> — SIGDIAL 2026 <em>(first author)</em> <a href="https://aclanthology.org/2026.sigdial-1.10/">↗</a></td>
 </tr>
 <tr>
 <td align="center">🆕</td>
-<td><strong>French RAG under Strict Constraints</strong> — CORIA-TALN 2026 <em>(accepted)</em></td>
+<td><strong>French RAG under Strict Constraints</strong> — EvalLLM Challenge, CORIA-TALN 2026</td>
 </tr>
 <tr>
 <td align="center">📄</td>
-<td><strong>Pretraining Strategies for Low-Resource MT</strong> — AfricaNLP 2025 <a href="https://openreview.net/pdf?id=FSa9WBovfD">↗</a></td>
-</tr>
-<tr>
-<td align="center">📄</td>
-<td><strong>Ngambay–French Neural Machine Translation</strong> — NLP4TIA @ RANLP 2023 <a href="http://arxiv.org/abs/2308.13497">↗</a></td>
-</tr>
-<tr>
-<td align="center">📄</td>
-<td><strong>MasakhaNEWS: News Topic Classification for African Languages</strong> — IJCNLP-AACL 2023 <a href="https://arxiv.org/abs/2304.09972">↗</a> <em>(most-cited work)</em></td>
+<td><strong>Pretraining Strategies using Monolingual and Parallel Data for Low-Resource MT</strong> — AfricaNLP @ ACL 2025 <a href="https://aclanthology.org/2025.africanlp-1.6/">↗</a></td>
 </tr>
 <tr>
 <td align="center">📄</td>
@@ -82,29 +76,39 @@ class Sakayo:
 </tr>
 <tr>
 <td align="center">📄</td>
-<td><strong>Error Correction DNNs for Wildlife-Vehicle Collision Data</strong> — MDPI Mathematics <a href="https://www.mdpi.com/2227-7390/10/21/3988/pdf">↗</a></td>
+<td><strong>MasakhaNEWS: News Topic Classification for African Languages</strong> — IJCNLP-AACL 2023 <a href="https://arxiv.org/abs/2304.09972">↗</a> <em>(most-cited work)</em></td>
+</tr>
+<tr>
+<td align="center">📄</td>
+<td><strong>Ngambay–French Neural Machine Translation</strong> — NLP4TIA @ RANLP 2023 <em>(first author)</em> <a href="https://aclanthology.org/2023.nlp4tia-1.6">↗</a></td>
+</tr>
+<tr>
+<td align="center">📄</td>
+<td><strong>Error Correction DNNs for Wildlife-Vehicle Collision Data</strong> — MDPI Mathematics <a href="https://www.mdpi.com/2227-7390/10/21/3988">↗</a></td>
 </tr>
 </table>
 
-> 📎 Full list & citation count → [Google Scholar](https://scholar.google.com/citations?user=uKClSfsAAAAJ&hl) · [toadoum.github.io](https://toadoum.github.io)
+> 📎 Under review: *Beyond Separability* (NAACL 2027) · *FIRLAD* (AAMAS 2027)
+> Full list & citations → [Google Scholar](https://scholar.google.com/citations?user=uKClSfsAAAAJ&hl=en) · [toadoum.github.io](https://toadoum.github.io)
 
 ---
 
 ### 🗺️ Journey So Far
 
 ```
-2026 ──── PhD Year 2 @ CRIL-CNRS — first papers accepted (SIGDIAL, CORIA-TALN)
+2026 ──── PhD Year 2 @ CRIL-CNRS — SIGDIAL 2026 paper presented (oral)
+  │       Two papers under review (NAACL 2027, AAMAS 2027)
   │       Teaching Algorithmics @ Université d'Artois
-  │       Founder & CEO @ PlotWeaver — Hausa/Yoruba voice AI in production
   │
 2025 ──── PhD in AI begins @ CRIL-CNRS, Université d'Artois (ANR HYCI project)
   │       UNICEF Consultant (RCCE) — Chad
-  │       ML Engineer @ CDIAL — African ASR/TTS
+  │       ML Engineer @ CDIAL — ASR/TTS experiments for African languages
   │
 2023 ──── NLP Engineer @ Batazia — multilingual product NLP
   │       Summer Research Intern @ EPFL — polarization detection
   │       Lead Trainer @ Tec4Tchad — Python, ML, Git (40+ students)
   │       MSc Machine Intelligence (AMMI) — Google & Meta Scholar
+  │       DeepMind-funded data science programme @ AIMS Rwanda
   │
 2022 ──── Project Lead ML Intern @ STEM-Away
   │
@@ -132,6 +136,7 @@ class Sakayo:
 
 **Infrastructure & Tools**
 
+![Google Cloud](https://img.shields.io/badge/Google_Cloud_·_Vertex_AI-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -146,6 +151,7 @@ class Sakayo:
 ![ASR](https://img.shields.io/badge/ASR-1e4058?style=flat-square)
 ![TTS](https://img.shields.io/badge/TTS-1e4058?style=flat-square)
 ![Machine Translation](https://img.shields.io/badge/Machine_Translation-1e4058?style=flat-square)
+![Multilingual Evaluation](https://img.shields.io/badge/Multilingual_Evaluation-1e4058?style=flat-square)
 ![Low--Resource Languages](https://img.shields.io/badge/Low--Resource_Languages-1e4058?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-1e4058?style=flat-square)
 
@@ -157,13 +163,13 @@ class Sakayo:
 
 <div align="center">
 
-🎓 **Google & Meta Scholar** (AMMI) · 🎓 **MasterCard Foundation Scholar** (AIMS) · 🚀 **NVIDIA Inception** (PlotWeaver)
+🎓 **Google & Meta Scholar** (AMMI) · 🎓 **MasterCard Foundation Scholar** (AIMS) · ☁️ **Google Cloud research credits** (Ngambay–French NMT)
 
-📝 **7+ Publications** · 🌍 **5+ African Languages** in production NLP systems · 🎙️ Voice AI serving real users
+📝 **7 Publications** + 2 under review · 🌍 **5+ African Languages** in my research · 🎤 SIGDIAL 2026 oral
 
-🔬 **Reviewer**: Masakhane African Languages Hub, IGI Global · 👨‍🏫 **Trained 80+ students** across Chad & Cameroon
+🔬 **Reviewer**: Masakhane African Languages Hub, IGI Global · 👨‍🏫 **145+ students taught** across Chad, Cameroon & France
 
-📺 **Sakayo Tech** — AI education for francophone African students · 🤝 Mentorship program for 20 young Chadian innovators
+📺 **Sakayo Tech** — AI education for francophone African students · 🤝 Mentorship programme for young Chadian innovators
 
 </div>
 
@@ -193,7 +199,7 @@ class Sakayo:
 
 ### 📫 Let's Talk
 
-**Building something for underserved languages? I'd love to hear about it.**
+**Hosting a 2027 research intern in speech, multilingual NLP or evaluation? Building something for underserved languages? I'd love to hear from you.**
 
 [![Email](https://img.shields.io/badge/sakayo@cril.fr-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakayo@cril.fr)
 [![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/toadoum)
