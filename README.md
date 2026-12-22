@@ -45,7 +45,7 @@ Full list and citations on [Google Scholar](https://scholar.google.com/citations
 ## Selected projects
 
 - **[IntertextMigra](https://github.com/Toadoum/IntertextMigra)** — experiential intertextuality across migration routes; an annotation-free task on French narratives (SIGDIAL 2026).
-- **[causlink](https://github.com/Toadoum/causlink)** — a Python library for causal and discourse relation extraction, with a pluggable extractor API.
+- **causlink** *(private · under development)* — a Python library for causal and discourse relation extraction, with a pluggable extractor API; folding into my PhD work, to be released with the paper.
 - **[ai-research-skill](https://github.com/Toadoum/ai-research-skill)** — a self-improving research-workflow skill for Claude, Codex, and OpenClaw.
 
 ## Education
