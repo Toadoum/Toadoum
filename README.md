@@ -17,7 +17,7 @@
 
 I am a PhD candidate in AI at **CRIL-CNRS (UMR 8188), Université d'Artois**, within the ANR HYCI project. My thesis, *Intertextuality and Causality: Towards a Semantic Analysis of Discourses*, studies how texts relate in meaning — through shared experience and through cause — and brings together neural NLP and formal methods.
 
-My research spans discourse semantics, causal reasoning, formal explainability (XAI), and NLP and speech for low-resource African languages. I am a native speaker of Ngambay and French, and I have worked on Ngambay, Hausa, Yoruba, Wolof, and others.
+My research spans discourse semantics, causal reasoning, formal explainability (XAI), and NLP and speech for low-resource African languages. I am a native speaker of Mbay and French, and I have worked on Ngambay, Hausa, Yoruba, Wolof, and others.
 
 I am **open to research internships in 2027** in speech, multilingual NLP, or evaluation.
 
